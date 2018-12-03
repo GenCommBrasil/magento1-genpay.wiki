@@ -20,6 +20,7 @@
  + [Checklist para validação em Sandbox](https://github.com/luizhfs94/magento1-rakuten-pay/wiki/Checklist-para-valida%C3%A7%C3%A3o-em-Sandbox)
 
  #### 1.2.4 - Guia de utilização
+ + [Tipo de Pagamentos aceitos](https://github.com/RakutenBrasil/magento1-rakuten-pay/wiki/Tipos-de-Pagamentos)
  + [Utilização como Cliente](https://github.com/luizhfs94/magento1-rakuten-pay/wiki/Utilização-como-Cliente)
  + [Utilização como Administrador](https://github.com/luizhfs94/magento1-rakuten-pay/wiki/Utilização-como-Administrador)
 
