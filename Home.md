@@ -1,5 +1,5 @@
 ![Logo](https://raw.githubusercontent.com/RakutenBrasil/magento1-rakuten-pay/master/images/logo-rakuten-pay.png)
-# Guia implantação do _Rakuten Pay_    
+# Guia implantação do _Rakuten Connector_    
 
 ## Sumário
 -------------------------------------
